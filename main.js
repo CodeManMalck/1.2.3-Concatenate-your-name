@@ -1,1 +1,1 @@
-console.log(/* Your code here */);
+console.log('Samuel' + ' Frias');
