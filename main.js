@@ -1,1 +1,4 @@
-console.log(/* Your code here */);
+let firstName = 'Raymond'
+let lastName = 'Lei' 
+
+console.log(firstName + ' ' + lastName);
